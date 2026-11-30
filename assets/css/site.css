@@ -619,8 +619,7 @@ html.hero-row-dark .travel__col.is-on-light .hero__intro-text{color:#e1e0d8}
 @media (prefers-reduced-motion:reduce){ .vbox, .vbox__frame, .vbox__close svg{transition:none} }
 
 /* Ribbon Awwwards (Nominee): vị trí như mã gốc (giữa mép phải, z 999 — dưới thanh menu / menu / loading), màu theo site */
-/* tạm ẩn (Kaixa 2026-11-19) — bỏ display:none để hiện lại */
-.aw-ribbon{display:none; position:fixed; z-index:999; top:50%; right:0; transform:translateY(-50%); line-height:0}
+.aw-ribbon{position:fixed; z-index:999; top:50%; right:0; transform:translateY(-50%); line-height:0}
 .aw-ribbon a{display:block}
 .aw-ribbon svg{display:block}
 .aw-ribbon__bg{fill:var(--lime)}
